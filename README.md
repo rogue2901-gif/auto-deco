@@ -146,4 +146,3 @@ g++ -std=c++20 -O1 -g -fsanitize=address,undefined -I src \
 ```
 
 MIT licensed — see `LICENSE`.
- 
